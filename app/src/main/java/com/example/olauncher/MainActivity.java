@@ -57,11 +57,7 @@ public class MainActivity extends AppCompatActivity {
         appEntries = new ArrayList<>();
         for (ApplicationInfo appInfo : apps) {
 
-            if ((appInfo.flags & ApplicationInfo.FLAG_SYSTEM) != 0
-                    && (appInfo.flags & ApplicationInfo.FLAG_UPDATED_SYSTEM_APP) == 0) {
-                // Pure system app — skip it
-                continue;
-            }
+
 
 
             String name = appInfo.loadLabel(pm).toString();
